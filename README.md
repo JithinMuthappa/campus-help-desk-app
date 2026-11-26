@@ -57,6 +57,10 @@ Choose the Student or Staff portal at sign-in. Student registration creates stud
 
 [Watch the short AI fallback demo](docs/demo/ai-fallback-demo.webm). It shows a student ticket saved successfully while AI is unconfigured, with the ticket remaining Open. AI-generated suggestions and staff editing are not shown because no provider key is configured.
 
+## Project report
+
+[Read the complete project report](docs/Campus_Help_Desk_Project_Report.pdf). It covers the goals, architecture, technology choices, implementation, setup, tests, limitations, and application screenshots.
+
 ## Commands
 
 - `npm run dev` — start API and frontend in development mode.
